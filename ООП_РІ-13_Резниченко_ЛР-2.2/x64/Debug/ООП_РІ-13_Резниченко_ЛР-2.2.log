@@ -1,0 +1,5 @@
+﻿  IntSet.cpp
+  ООП_РІ-13_Резниченко_ЛР-2.2.cpp
+  Generating Code...
+D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.2\ООП_РІ-13_Резниченко_ЛР-2.2\IntSet.cpp(1,10): error C1083: Cannot open include file: 'pch.h': No such file or directory
+D:\2 семестр\ООП\ЛР 2\ООП_РІ-13_Резниченко_ЛР-2.2\ООП_РІ-13_Резниченко_ЛР-2.2\ООП_РІ-13_Резниченко_ЛР-2.2.cpp(1,10): error C1083: Cannot open include file: 'pch.h': No such file or directory
